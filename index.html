@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+<body>
+    
+        <div class="flex flex-col justify-center gap-2 items-center h-screen w-full">
+        <input class="input input-primary  w-[30%] " id="username" type="text">
+        <div class="relative w-full flex justify-center">
+            <input class="input input-primary w-[30%] " id="password" type="password">
+            <img id="openbtn" class="absolute w-12 right-[36%] top-1 " src="open.png" alt="">
+            <img id="closebtn" class="absolute w-12 right-[36%] top-1  hidden" src="close.png" alt="">
+        </div>
+        <button id="btn" class="btn btn-primary w-[30%]">Kirish</button>
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>
